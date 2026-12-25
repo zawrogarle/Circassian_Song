@@ -1,0 +1,108 @@
+{
+  "introImages": ["intro_1.jpg", "intro_2.jpg", "intro_3.jpg"],
+  "instruments": [
+    {
+      "id": "Pshine",
+      "name": "Пшынэ",
+      "description": "(Pshine): is a free-reed wind instrument related to the accordion and harmonica, built with a flexible pleated bellows connecting two polished wooden side chambers equipped with buttons and reeds. It spread among Circassians from the second half of the nineteenth century and became one of the most prominent instruments for solo playing, singing, and folk dances, with the performer pressing the bellows and buttons to produce lively melodies and harmonies.",
+      "audio": [
+        { "file": "pshine.mp3" }
+      ],
+      "images": ["phine_1.jpg", "phine_2.jpg", "phine_3.jpg"]
+    },
+    {
+      "id": "Pkhachich",
+      "name": "ПхъэцӀыч",
+      "description": "(Pkhachich): is a percussion idiophone made of dried wooden plates or clappers crafted from hardwoods such as beech, elm, chestnut, or maple. The player holds the wooden pieces in the hands and strikes them together to produce a sharp, distinct rhythm that anchors songs and dances, frequently accompanying instruments like the qamil, shik'epshine, and pshine.",
+      "audio": [
+        { "file": "pkhatsech.mp3" }
+      ],
+      "images": ["pkhatsech.png"]
+    },
+    {
+      "id": "Baraban",
+      "name": "шотIырыпI(Бэрэбан)",
+      "description": "(Shontrip / Baraban): is a membranophone percussion instrument in the form of a large traditional drum akin to a dhol, consisting of a frame with a stretched skin membrane struck by hand or with two short batons. It provides a strong, driving rhythmic pulse for music and dances and requires considerable physical stamina, which can cause hand fatigue or bleeding during long training sessions or heavy playing.",
+      "audio": [
+        { "file": "baraban.mp3" }
+      ],
+      "images": ["baraban_1.png", "baraban_2.png"]
+    },
+    {
+      "id": "Pkhetaw",
+      "name": "ПхъэтIаркъу",
+      "description": "(Pkhetaw / Pkhaterki): is a small wooden percussion idiophone resembling a small wooden table or box built to withstand repeated striking with sticks. Musicians use it to keep steady tempo, meter, and rhythmic structure during ensemble or dance performances.",
+      "audio": [
+        { "file": "pkhatarko.mp3" }
+      ],
+      "images": ["pkhatarko.jpeg"]
+    },
+    {
+      "id": "Kamyl",
+      "name": "Къамыл",
+      "description": "(Kamyl): is one of the oldest authentic Circassian aerophones, taking the form of an end-blown open flute or pipe typically featuring three finger holes. It was traditionally made from reed or hollowed wood and later also crafted from a thin metal tube roughly seventy centimeters long, accompanying shepherds in the mountains as well as youth circle dances alongside other instruments.",
+      "audio": [
+        { "file": "kamyl.mp3" }
+      ],
+      "images": ["kamyl.jpeg"]
+    },
+    {
+      "id": "apapshine",
+      "name": "Ӏэпэпшынэ",
+      "description": "(apapshine): is a plucked chordophone played by plucking the strings with the fingers, with its name combining \"Ӏэпэ\" (finger) and \"пшынэ\" (musical instrument). It features a wooden body and soundbox with a neck and strings plucked for free accompaniment and musical improvisation, and sets of it were rebuilt in the twentieth century to perform across different voice registers.",
+      "audio": [
+        { "file": "Apapshine.mp3" }
+      ],
+      "images": ["apapshine.jpg"]
+    },
+    {
+      "id": "shichepshine",
+      "name": "ШыкIэпшынэ",
+      "description": "(shichepshine): is a signature Circassian bowed chordophone also known as a horse-tail violin, with a name formed from \"шы\" (horse), \"кӀэ\" (tail), and \"пшынэ\" (instrument). Its hollowed body, neck, and rounded pegbox are typically carved from a single piece of wood such as pear, linden, or maple and covered with a thin wooden soundboard with sound holes, while its strings and bow are strung with horsehair and held vertically resting on the knee to accompany singers, storytellers, and dances.",
+      "audio": [
+        { "file": "shichepshine.mp3" }
+      ],
+      "images": ["shichepshine_1.jpeg", "shichepshine_2.jpg"]
+    },
+    {
+      "id": "Bzhamiy",
+      "name": "Бжьамий",
+      "description": "(Bzhamiy): \"Hornpipe\" is a traditional folk horn wind instrument that appears in two main forms: a simple hollowed animal horn blown directly from its narrow end without finger holes, producing a low, deep, horn-like tone suited to quiet or ceremonial settings such as older customs like the \"chapsh\" rite near a sick person; and a composite form that pairs a finger-holed wooden pipe with a horn bell extension to project and shape the sound, allowing broader melodic fingering and shifting notes compared with a plain, holeless horn.",
+      "audio": [
+        { "title": "Standard", "file": "bjamy_1.mp3" },
+        { "title": "With the extension", "file": "bjamy_2.mp3" }
+      ],
+      "images": ["bjamy_1.jpg", "bjamy_2.jpg"]
+    },
+    {
+      "id": "Syrina",
+      "name": "Сырина",
+      "description": "(Syrina): is an ancient wind aerophone resembling a pipe or whistle, sometimes fitted with three finger holes near the lower end. It was often made from a walnut branch cut in early spring or autumn or from cane for temporary use due to its short lifespan, and its use declined with few surviving originals while related names like \"sibsi\" appear among Circassians in the diaspora.",
+      "audio": [],
+      "images": ["serena.jpg"]
+    },
+    {
+      "id": "Naqyra",
+      "name": "Накъырэ",
+      "description": "(Naqyra): is a folk reed aerophone equipped with a single or double vibrating reed within the shawm and pipe family. Sound is produced by blowing through the vibrating reed, and the instrument is documented in organological studies of traditional Adyghe folk instruments.",
+      "audio": [],
+      "images": ["Naqyra.jpg"]
+    },
+    {
+      "id": "Pshinedyquaquae",
+      "name": "пшынэтIоркIуэ(Пшынэдыкъуакъуэ)",
+      "description": "(Pshinet'ork'ue / Pshinedyquaquae): is an ancient plucked chordophone consisting of a wooden frame with taut strings plucked by hand. It is counted among early stringed instruments in the musical history of the Caucasus and Adyghe heritage, noted for its delicate tone in specialized studies of traditional instruments.",
+      "audio": [],
+      "images": ["Pshinedyquaquae.jpeg"]
+    },
+    {
+      "id": "Fendpshine",
+      "name": "Фэндпшынэ",
+      "description": "\"Fendpshine\" is a traditional Circassian folk aerophone associated with wind and bagpipe-style instruments, categorized within the wind instrument repertoire in organological studies of Circassian musical heritage and appearing in regional contexts alongside related wind designations such as \"bjinefy.\" It has also been featured in contemporary Circassian folk works, notably used by the group Hagauj (Хьэгъэудж) in the video for \"The Oldest Song Ever.\"",
+      "audio": [
+        { "file": "fendpshine.mp3" }
+      ],
+      "images": ["fendpshine.png"]
+    }
+  ]
+}
