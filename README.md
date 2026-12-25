@@ -1,4 +1,4 @@
-# Circassian Songs (Къуэмыщl уэрдхэр)
+# Circassian Songs (Къуэмыщl уэрэдхэр)
 
 The backend of an offline Circassian songs app, written in C# / .NET 9.
 
